@@ -1,0 +1,8 @@
+trips_*/
+zones_*.csv
+data_lake_*/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
